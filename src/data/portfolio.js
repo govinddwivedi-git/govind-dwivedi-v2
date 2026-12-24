@@ -11,6 +11,7 @@ import cpTrackerImage from "../assets/cp.png";
 import apexLearningImage from "../assets/apexlearning.png";
 import voluntreeImage from "../assets/volunteer.png";
 import apexLearningProImage from "../assets/apex-learning-pro.png";
+import atlasImage from "../assets/atlas.png";
 import gfgLogo from "../assets/gfglogo.jpeg";
 import leetcodeLogo from "../assets/lclogo.png";
 import leetcodeKnight from "../assets/knight.png";
@@ -211,6 +212,19 @@ export const projects = [
     live: "https://chat-bot-component.vercel.app/",
     status: "Live",
     tech: ["ReactJS", "Gemini API", "Cloudinary", "MongoDB", "ExpressJS", "Multer"],
+    featured: false,
+  },
+  {
+    id: 9,
+    name: "Atlas",
+    short: "A programming documentation search engine written from scratch in Go, with a compressed inverted index, BM25 ranking, exact WAND pruning, and phrase search.",
+    description:
+      "Atlas searches official Python, Go, and PostgreSQL documentation through a search engine built from scratch. It combines a compressed inverted index and BM25 ranking with exact WAND and Block-Max WAND, phrase queries, autocomplete, and a documentation crawler.",
+    image: atlasImage,
+    github: "https://github.com/govinddwivedi-git/atlas",
+    live: null,
+    status: "Open source",
+    tech: ["Go", "BM25", "Inverted Index", "WAND", "Full-text search"],
     featured: false,
   },
 ];

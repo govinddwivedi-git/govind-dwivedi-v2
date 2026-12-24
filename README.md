@@ -19,3 +19,8 @@ Personal developer portfolio built with React, Vite, and Tailwind CSS. It presen
 - Framer Motion
 - Lucide React
 - React Icons
+
+## Contributors
+
+- [Govind Dwivedi](https://github.com/govinddwivedi-git) — author and maintainer
+- Claude (Anthropic's AI coding assistant, via Claude Code) — AI-assisted development

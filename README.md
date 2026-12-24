@@ -24,3 +24,4 @@ Personal developer portfolio built with React, Vite, and Tailwind CSS. It presen
 
 - [Govind Dwivedi](https://github.com/govinddwivedi-git) — author and maintainer
 - Claude (Anthropic's AI coding assistant, via Claude Code) — AI-assisted development
+- GitHub Copilot (GitHub's AI pair programmer) — AI-assisted development

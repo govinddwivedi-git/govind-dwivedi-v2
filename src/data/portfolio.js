@@ -113,9 +113,9 @@ export const projects = [
   {
     id: 1,
     name: "Atlas",
-    short: "A programming documentation search engine written from scratch in Go, with a compressed inverted index, BM25 ranking, exact WAND pruning, and phrase search.",
+    short: "Built from scratch in Go, Atlas crawls programming docs, stores them in a compressed on-disk inverted index, and retrieves relevant pages with BM25, exact WAND pruning, and phrase search.",
     description:
-      "Atlas searches official Python, Go, and PostgreSQL documentation through a search engine built from scratch. It combines a compressed inverted index and BM25 ranking with exact WAND and Block-Max WAND, phrase queries, autocomplete, and a documentation crawler.",
+      "Atlas is a programming documentation search engine built from scratch in Go. It includes a custom analyzer, SPIMI index builder, compressed on-disk segments, BM25 ranking, and exact WAND and Block-Max WAND retrieval. Phrase search, spelling suggestions, autocomplete, and snippets power the query experience; incremental indexing, sharding, replicas, and caching extend the system.",
     image: atlasImage,
     github: "https://github.com/govinddwivedi-git/atlas",
     live: null,

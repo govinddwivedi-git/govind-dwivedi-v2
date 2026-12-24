@@ -112,6 +112,19 @@ export const experiences = [
 export const projects = [
   {
     id: 1,
+    name: "Atlas",
+    short: "A programming documentation search engine written from scratch in Go, with a compressed inverted index, BM25 ranking, exact WAND pruning, and phrase search.",
+    description:
+      "Atlas searches official Python, Go, and PostgreSQL documentation through a search engine built from scratch. It combines a compressed inverted index and BM25 ranking with exact WAND and Block-Max WAND, phrase queries, autocomplete, and a documentation crawler.",
+    image: atlasImage,
+    github: "https://github.com/govinddwivedi-git/atlas",
+    live: null,
+    status: "Open source",
+    tech: ["Go", "BM25", "Inverted Index", "WAND", "Full-text search"],
+    featured: true,
+  },
+  {
+    id: 2,
     name: "Apex Learning Pro",
     short: "A robust Learning Management System (LMS) backend built with Node.js and MongoDB. It features secure JWT authentication, course management, media handling via Cloudinary, and integrated Stripe payments.",
     description:
@@ -121,10 +134,10 @@ export const projects = [
     live: null,
     status: "Coming soon",
     tech: ["NodeJS", "ExpressJS", "MongoDB", "JWT", "Cloudinary", "Stripe"],
-    featured: true,
+    featured: false,
   },
   {
-    id: 2,
+    id: 3,
     name: "Voluntree: Make A Difference",
     short: "Voluntree is a comprehensive volunteer management platform that connects passionate volunteers with meaningful causes to create positive change in communities. It is our HackByte 3.0 hackathon project built within strict deadline of 36 hours.",
     description:
@@ -137,7 +150,7 @@ export const projects = [
     featured: false,
   },
   {
-    id: 3,
+    id: 4,
     name: "Apex Learning: AI-Powered Learning Platform",
     short: "Apex Learning is an innovative AI-powered learning platform that helps students and professionals create personalized study materials, practice tests, and educational content.",
     description:
@@ -150,7 +163,7 @@ export const projects = [
     featured: false,
   },
   {
-    id: 4,
+    id: 5,
     name: "CP Community Tracker",
     short: "A comprehensive platform for tracking and analyzing competitive programming performance across multiple coding platforms. This system helps students monitor their progress and rankings across different competitive programming websites while providing detailed analysis of their coding journey.",
     description:
@@ -163,7 +176,7 @@ export const projects = [
     featured: false,
   },
   {
-    id: 5,
+    id: 6,
     name: "Portfolio v1",
     short: "A modern, responsive portfolio website built with React, Framer Motion, and Tailwind CSS to showcase my skills, projects, education, and work experience.",
     description:
@@ -176,7 +189,7 @@ export const projects = [
     featured: false,
   },
   {
-    id: 6,
+    id: 7,
     name: "Student Query Resolution Chatbot",
     short: "An interactive chatbot system designed to help resolve student queries efficiently. The system features both user and admin interfaces, allowing for dynamic query handling and response management.",
     description:
@@ -189,7 +202,7 @@ export const projects = [
     featured: false,
   },
   {
-    id: 7,
+    id: 8,
     name: "Web-Based Code Editor and Compiler",
     short: "This project is a web-based code editor and compiler, built using CodeMirror for code editing and CompileX for code compilation.",
     description:
@@ -202,7 +215,7 @@ export const projects = [
     featured: false,
   },
   {
-    id: 8,
+    id: 9,
     name: "ChatBot with Image Analysis",
     short: "A real-time AI chat application powered by Google Gemini 2.0 Flash, featuring image upload and analysis, persistent chat history with MongoDB, and a modern, responsive UI. It includes typing indicators for a live chat feel and auto-scrolling for smooth conversation flow.",
     description:
@@ -212,19 +225,6 @@ export const projects = [
     live: "https://chat-bot-component.vercel.app/",
     status: "Live",
     tech: ["ReactJS", "Gemini API", "Cloudinary", "MongoDB", "ExpressJS", "Multer"],
-    featured: false,
-  },
-  {
-    id: 9,
-    name: "Atlas",
-    short: "A programming documentation search engine written from scratch in Go, with a compressed inverted index, BM25 ranking, exact WAND pruning, and phrase search.",
-    description:
-      "Atlas searches official Python, Go, and PostgreSQL documentation through a search engine built from scratch. It combines a compressed inverted index and BM25 ranking with exact WAND and Block-Max WAND, phrase queries, autocomplete, and a documentation crawler.",
-    image: atlasImage,
-    github: "https://github.com/govinddwivedi-git/atlas",
-    live: null,
-    status: "Open source",
-    tech: ["Go", "BM25", "Inverted Index", "WAND", "Full-text search"],
     featured: false,
   },
 ];
